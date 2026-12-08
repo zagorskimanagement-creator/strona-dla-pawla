@@ -35,7 +35,7 @@ function initMobileMenu() {
 
 /* ----- Active nav link (compare filename) ----- */
 function setActiveNavLink() {
-  var page = window.location.pathname.split('/').pop() || 'index.html';
+  var page = (window.location.pathname.split('/').pop() || 'index').replace(/\.html$/, '') + '.html';
   if (page === '') page = 'index.html';
 
   document.querySelectorAll('.nav-link[data-page]').forEach(function (link) {
